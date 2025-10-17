@@ -526,3 +526,147 @@ tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 tmpfs           336M   76K  336M   1% /run/user/1001
 ===========================================
 
+===========================================
+System Monitor Log - 2025-10-16 23:28:01
+-------------------------------------------
+Uptime:
+ 23:28:01 up  4:09,  4 users,  load average: 0.18, 0.14, 0.10
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.2Gi       382Mi        74Mi       1.1Gi       1.1Gi
+Swap:          3.4Gi        81Mi       3.4Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           336M  2.2M  334M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.7G  3.9M  1.7G   1% /tmp
+tmpfs           336M  128K  336M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  336M   1% /run/user/1001
+===========================================
+
+===========================================
+System Monitor Log - 2025-10-16 23:29:01
+-------------------------------------------
+Uptime:
+ 23:29:01 up  4:10,  4 users,  load average: 0.13, 0.13, 0.09
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.2Gi       364Mi        74Mi       1.1Gi       1.1Gi
+Swap:          3.4Gi        81Mi       3.4Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           336M  2.2M  334M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.7G  3.9M  1.7G   1% /tmp
+tmpfs           336M  128K  336M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  336M   1% /run/user/1001
+===========================================
+
+===========================================
+System Monitor Log - 2025-10-16 23:30:01
+-------------------------------------------
+Uptime:
+ 23:30:01 up  4:11,  4 users,  load average: 0.16, 0.13, 0.10
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.2Gi       348Mi        74Mi       1.1Gi       1.1Gi
+Swap:          3.4Gi        81Mi       3.4Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           336M  2.2M  334M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.7G  3.9M  1.7G   1% /tmp
+tmpfs           336M  128K  336M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  336M   1% /run/user/1001
+===========================================
+
+===========================================
+System Monitor Log - 2025-10-16 23:31:01
+-------------------------------------------
+Uptime:
+ 23:31:01 up  4:12,  4 users,  load average: 0.06, 0.11, 0.09
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.1Gi       371Mi        74Mi       1.1Gi       1.1Gi
+Swap:          3.4Gi        81Mi       3.4Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           336M  2.2M  334M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.7G  3.9M  1.7G   1% /tmp
+tmpfs           336M  128K  336M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  336M   1% /run/user/1001
+===========================================
+
+===========================================
+System Monitor Log - 2025-10-16 23:32:01
+-------------------------------------------
+Uptime:
+ 23:32:01 up  4:13,  4 users,  load average: 0.02, 0.08, 0.08
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.1Gi       372Mi        74Mi       1.1Gi       1.1Gi
+Swap:          3.4Gi        81Mi       3.4Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           336M  2.2M  334M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.7G  3.9M  1.7G   1% /tmp
+tmpfs           336M  128K  336M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  336M   1% /run/user/1001
+===========================================
+
+===========================================
+System Monitor Log - 2025-10-16 23:33:01
+-------------------------------------------
+Uptime:
+ 23:33:01 up  4:14,  4 users,  load average: 0.00, 0.07, 0.08
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.1Gi       370Mi        74Mi       1.1Gi       1.1Gi
+Swap:          3.4Gi        81Mi       3.4Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           336M  2.2M  334M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.7G  3.9M  1.7G   1% /tmp
+tmpfs           336M  128K  336M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  336M   1% /run/user/1001
+===========================================
+
